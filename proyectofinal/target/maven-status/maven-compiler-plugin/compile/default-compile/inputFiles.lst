@@ -1,0 +1,17 @@
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\ejemplo\proyectofinal\ProyectofinalApplication.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\config\CustomSuccessHandler.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\config\SecurityConfig.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\config\WebConfig.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\controller\AuthController.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\controller\TestController.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\controller\WebController.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\dto\LoginDto.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\dto\RegisterDto.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\entity\Role.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\entity\User.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\repository\RoleRepository.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\repository\UserRepository.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\security\JwtAuthenticationFilter.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\security\JwtTokenProvider.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\service\CustomUserDetailsService.java
+C:\Users\deibi\Desktop\proyectofinal\src\main\java\com\seguridad\springsecuritydemo\SpringSecurityDemoApplication.java
